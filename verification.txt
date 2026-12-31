@@ -1,0 +1,16 @@
+p = 3 nodes 14 polynomial ground equations 26 PASS
+Both polynomials mod 7 [2]
+t in [ 186140661634507164962652 , 186140661634507164962653 ] x 10^-24
+rho in [ 2728713553878169054987550 , 2728713553878169054987551 ] x 10^-24
+p = 5 nodes 32 polynomial ground equations 62 PASS
+Both polynomials mod 7 [7]
+Both polynomials mod 53 [2, 5]
+t in [ 340901112452318819603546 , 340901112452318819603547 ] x 10^-24
+rho in [ 3633432080758292498009303 , 3633432080758292498009304 ] x 10^-24
+p = 7 nodes 58 polynomial ground equations 114 PASS
+Both polynomials mod 103 [16]
+Both polynomials mod 109 [1, 15]
+Both polynomials mod 211 [1, 2, 13]
+t in [ 410970437060472702166404 , 410970437060472702166405 ] x 10^-24
+rho in [ 4215956819657229874465127 , 4215956819657229874465128 ] x 10^-24
+All checks passed.
